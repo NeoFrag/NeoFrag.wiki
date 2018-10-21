@@ -10,3 +10,6 @@ These instructions can be used on Windows, Mac and Linux based Development boxes
 ## Install Docker
 
 Docker is available at https://docker.io. Download and install the Docker version suitable for your platform.
+
+## Docker Compose
+
